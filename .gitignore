@@ -1,0 +1,30 @@
+# 라이브러리 설치 폴더
+node_modules/
+
+# 빌드 결과물 (GitHub Pages 배포용으로만 사용)
+dist/
+
+build/
+
+Yellowsocks_Web/
+# IDE / 에디터 설정
+.vscode/
+.idea/
+.DS_Store
+
+# 로그 / 캐시 / 잡파일
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist-ssr/
+*.local
+*.log
+
+# 환경변수(비밀번호 등)
+.env
+.env.*
+!.env.example
+
+# 커서/기타 툴 폴더
+.cursor/
